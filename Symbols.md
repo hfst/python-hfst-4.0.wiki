@@ -27,7 +27,7 @@ These strings are used when referring to those symbols in individual transitions
 
  <nowiki>
     
-    fsm = hfst.HfstBasicTransducer()
+    fsm = hfst.HfstIterableTransducer()
     fsm.add_state(1)
     fsm.add_state(2)
     fsm.set_final_weight(2, 0.5)
@@ -155,7 +155,7 @@ Use [[hfst.tokenized_fst|PackageHfst#tokenized_fst-arg-weight0]] if you need spe
 
 In [[hfst.compile_sfst_file|PackageHfst#compile_sfst_file-filename-kwargs]], unknowns and identities cannot be used as they are not part of the SFST formalism. Also, the symbol for epsilon is `<>` and agreement variables must be used instead of flag diacritics.
 
-In [[hfst.substitute|HfstBasicTransducer#substitute-self-s-snone-kwargs]], all special symbols are supported. For epsilon, unknown and identity, the internal representations (`@_EPSILON_SYMBOL_@` etc.) are recognized. The function just performs a simple symbol substitution without considering any semantics.
+In [[hfst.substitute|HfstIterableTransducer#substitute-self-s-snone-kwargs]], all special symbols are supported. For epsilon, unknown and identity, the internal representations (`@_EPSILON_SYMBOL_@` etc.) are recognized. The function just performs a simple symbol substitution without considering any semantics.
 
 ## Tokenization
 

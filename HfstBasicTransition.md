@@ -1,16 +1,16 @@
 
-  * [[class HfstBasicTransition|HfstBasicTransition#class-hfstbasictransition]]
-    * [[\_\_init\_\_ (self, state, input, output, weight)|HfstBasicTransition#\_\_init\_\_-self-state-input-output-weight]]
-    * [[get_input_symbol (self)|HfstBasicTransition#get_input_symbol-self]]
-    * [[get_output_symbol (self)|HfstBasicTransition#get_output_symbol-self]]
-    * [[get_target_state (self)|HfstBasicTransition#get_target_state-self]]
-    * [[get_weight (self)|HfstBasicTransition#get_weight-self]]
-    * [[set_weight (self, weight)|HfstBasicTransition#set_weight-self-weight]]
-    * [[str (self)|HfstBasicTransition#str-self]]
+  * [[class HfstTransition|HfstTransition#class-hfsttransition]]
+    * [[\_\_init\_\_ (self, state, input, output, weight)|HfstTransition#\_\_init\_\_-self-state-input-output-weight]]
+    * [[get_input_symbol (self)|HfstTransition#get_input_symbol-self]]
+    * [[get_output_symbol (self)|HfstTransition#get_output_symbol-self]]
+    * [[get_target_state (self)|HfstTransition#get_target_state-self]]
+    * [[get_weight (self)|HfstTransition#get_weight-self]]
+    * [[set_weight (self, weight)|HfstTransition#set_weight-self-weight]]
+    * [[str (self)|HfstTransition#str-self]]
 
 ---
 
-## class HfstBasicTransition
+## class HfstTransition
 
 A transition class that consists of a target state, input and output symbols and a a tropical weight.
 
@@ -18,7 +18,7 @@ A transition class that consists of a target state, input and output symbols and
 
 ### \_\_init\_\_ (self, state, input, output, weight)
 
-Create an HfstBasicTransition leading to target state `state` with input symbol `input,` output symbol `output` and weight `weight`.
+Create an HfstTransition leading to target state `state` with input symbol `input,` output symbol `output` and weight `weight`.
   * `state` Number of the target state.
   * `input` The input string.
   * `output` The output string.
@@ -27,7 +27,7 @@ Throws: [[hfst.exceptions.EmptyStringException|PackageHfstExceptions#class-empty
 
  <nowiki>
     
-    transition = hfst.HfstBasicTransition(1, 'foo', 'bar', 0.5)
+    transition = hfst.HfstTransition(1, 'foo', 'bar', 0.5)
         
 </nowiki>
 

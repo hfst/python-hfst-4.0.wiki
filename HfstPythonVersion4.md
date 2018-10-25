@@ -4,7 +4,7 @@ Differences between versions 3.15.0 and 4.0 are listed here.
 
 ## HfstMutableTransducer
 
-Currently, we have HfstBasicTransducer, but a more descriptive name would be HfstMutableTransducer.
+Currently, we have HfstIterableTransducer, but a more descriptive name would be HfstMutableTransducer.
 
 ## Exceptions
 

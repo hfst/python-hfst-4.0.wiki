@@ -233,7 +233,7 @@ State is not final (and cannot have a final weight).
 
  <nowiki>
 
-    tr = hfst.HfstBasicTransducer()
+    tr = hfst.HfstIterableTransducer()
     tr.add_state(1)
         An exception is thrown as state number 1 is not final
     try:
@@ -243,12 +243,12 @@ State is not final (and cannot have a final weight).
 
 </nowiki>
 
-You should use function hfst.HfstBasicTransducer.is_final_state if you are not sure whether a
+You should use function hfst.HfstIterableTransducer.is_final_state if you are not sure whether a
 state is final.
 
 Thrown by:
 
-  * [[HfstBasicTransducer.get_final_weight(self, state)|HfstBasicTransducer#get_final_weight-self-state]].
+  * [[HfstIterableTransducer.get_final_weight(self, state)|HfstIterableTransducer#get_final_weight-self-state]].
 
 
 
@@ -294,7 +294,7 @@ The state number argument is not valid.
 
  <nowiki>
 
-    tr = hfst.HfstBasicTransducer()
+    tr = hfst.HfstIterableTransducer()
     tr.add_state(1)
     try:
         w = tr.get_final_weight(2)
@@ -303,12 +303,12 @@ The state number argument is not valid.
 
 </nowiki>
 
-See also: [[HfstBasicTransducer.is_final_state(self, state)|HfstBasicTransducer#is_final_state-self-state]]
+See also: [[HfstIterableTransducer.is_final_state(self, state)|HfstIterableTransducer#is_final_state-self-state]]
 
 Thrown by:
 
-  * [[HfstBasicTransducer.get_final_weight(self, state)|HfstBasicTransducer#get_final_weight-self-state]]
-  * [[HfstBasicTransducer.set_final_weight(self, state)|HfstBasicTransducer#set_final_weight-self-state]]
+  * [[HfstIterableTransducer.get_final_weight(self, state)|HfstIterableTransducer#get_final_weight-self-state]]
+  * [[HfstIterableTransducer.set_final_weight(self, state)|HfstIterableTransducer#set_final_weight-self-state]]
 
 Todo: Return None instead of throwing an error?
 

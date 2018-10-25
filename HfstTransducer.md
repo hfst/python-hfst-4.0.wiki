@@ -129,7 +129,7 @@ A synchronous finite-state transducer.
 
 With HfstTransducer constructors it is possible to create empty,
  epsilon, one-transition and single-path transducers.
- Transducers can also be created from scratch with [[HfstBasicTransducer]]
+ Transducers can also be created from scratch with [[HfstIterableTransducer]]
  and converted to an HfstTransducer.
  More complex transducers can be combined from simple ones with various functions.
 class HfstTransducer:
@@ -156,8 +156,8 @@ Create an empty transducer.
 
 ### \_\_init\_\_ (self, another)
 
-Create a deep copy of HfstTransducer `another` or a transducer equivalent to HfstBasicTransducer `another`.
-  * `another` An HfstTransducer or HfstBasicTransducer.
+Create a deep copy of HfstTransducer `another` or a transducer equivalent to HfstIterableTransducer `another`.
+  * `another` An HfstTransducer or HfstIterableTransducer.
 
 An example:
 
@@ -175,9 +175,9 @@ An example:
 
 ### \_\_init\_\_ (self, t, type)
 
-Create an HFST transducer equivalent to HfstBasicTransducer `t.` The type of the created transducer is defined by `type`.
+Create an HFST transducer equivalent to HfstIterableTransducer `t.` The type of the created transducer is defined by `type`.
 
-  * `t` An HfstBasicTransducer.
+  * `t` An HfstIterableTransducer.
   * `type` The type of the resulting transducer.
   
  If you want to use the default type, you can just call
@@ -650,8 +650,8 @@ Convert the transducer into an equivalent transducer in format `type`.
  [[HFST_OL_TYPE|ImplementationType]] or [[HFST_OLW_TYPE|ImplementationType]] transducer, but an [[HFST_OL_TYPE|ImplementationType]]
  or [[HFST_OLW_TYPE|ImplementationType]] transducer cannot be converted to any other type.
 
-Note: For conversion between HfstBasicTransducer and HfstTransducer,
- see [[HfstTransducer.\_\_init\_\_|HfstTransducer#\_\_init\_\_-self-another]] and [[HfstBasicTransducer.\_\_init\_\_|HfstBasicTransducer#\_\_init\_\_-transducer]].
+Note: For conversion between HfstIterableTransducer and HfstTransducer,
+ see [[HfstTransducer.\_\_init\_\_|HfstTransducer#\_\_init\_\_-self-another]] and [[HfstIterableTransducer.\_\_init\_\_|HfstIterableTransducer#\_\_init\_\_-transducer]].
 
 
 ---
@@ -875,9 +875,9 @@ Substitute symbols or transitions in the transducer.
   * `input` Whether substitution is performed on input side, defaults to True. Valid only if `s` and `S` are strings.
   * `output` Whether substitution is performed on output side, defaults to True. Valid only if `s` and \ S are strings.
 
- For more information, see [[HfstBasicTransducer.substitute|HfstBasicTransducer#substitute-self-s-snone-kwargs]]. The function works similarly, with the exception of argument `S,` which must be an [[HfstTransducer]] instead of [[HfstBasicTransducer]].
+ For more information, see [[HfstIterableTransducer.substitute|HfstIterableTransducer#substitute-self-s-snone-kwargs]]. The function works similarly, with the exception of argument `S,` which must be an [[HfstTransducer]] instead of [[HfstIterableTransducer]].
 
-See also: [[HfstBasicTransducer.substitute|HfstBasicTransducer#substitute-self-s-snone-kwargs]]
+See also: [[HfstIterableTransducer.substitute|HfstIterableTransducer#substitute-self-s-snone-kwargs]]
 
 
 ---
@@ -902,8 +902,8 @@ Lookup string `input`.
 Note: This function has an efficient implementation only for optimized lookup format
        [[HFST_OL_TYPE|ImplementationType]] or [[HFST_OLW_TYPE|ImplementationType]]). Other formats perform the
        lookup via composition. Consider converting the transducer to optimized lookup format
-       or to a HfstBasicTransducer. Conversion to HFST_OL(W)_TYPE might take a while but the
-       lookup is fast. Conversion to HfstBasicTransducer is quick but lookup is slower.
+       or to a HfstIterableTransducer. Conversion to HFST_OL(W)_TYPE might take a while but the
+       lookup is fast. Conversion to HfstIterableTransducer is quick but lookup is slower.
 
 ---
 

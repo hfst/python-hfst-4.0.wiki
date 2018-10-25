@@ -8,8 +8,8 @@ List of contents of package hfst
 | ------------- | ----------- |
 | [[class AttReader\|AttReader]] | A class for reading input in AT&T text format and converting it into transducer(s). |
 | [[class PrologReader\|Prologreader]] | A class for reading input in prolog text format and converting it into transducer(s). |
-| [[class HfstBasicTransducer\|HfstBasicTransducer]] | A simple transducer class with tropical weights. |
-| [[class HfstBasicTransition\|HfstBasicTransition]] | A transition class that consists of a target state, input and output symbols and a a tropical weight. |
+| [[class HfstIterableTransducer\|HfstIterableTransducer]] | A simple transducer class with tropical weights. |
+| [[class HfstTransition\|HfstTransition]] | A transition class that consists of a target state, input and output symbols and a a tropical weight. |
 | [[class HfstTransducer\|HfstTransducer]] | A synchronous finite-state transducer. |
 | [[class HfstInputStream\|HfstInputStream]] | A stream for reading HFST binary transducers. |
 | [[class HfstOutputStream\|HfstOutputStream]] | A stream for writing HFST binary transducers. |
@@ -89,7 +89,7 @@ An example:
 
  <nowiki>
     
-    fsm = hfst.HfstBasicTransducer()
+    fsm = hfst.HfstIterableTransducer()
     fsm.add_state(1)
     fsm.set_final_weight(1, 2.0)
     fsm.add_transition(0, 1, "foo", hfst.EPSILON)
@@ -111,7 +111,7 @@ An example:
 
  <nowiki>
     
-    fsm = hfst.HfstBasicTransducer()
+    fsm = hfst.HfstIterableTransducer()
     fsm.add_state(1)
     fsm.set_final_weight(1, -0.5)
     fsm.add_transition(0, 1, "foo", hfst.UNKNOWN)
@@ -134,7 +134,7 @@ An example:
 
  <nowiki>
     
-    fsm = hfst.HfstBasicTransducer()
+    fsm = hfst.HfstIterableTransducer()
     fsm.add_state(1)
     fsm.set_final_weight(1, 1.5)
     fsm.add_transition(0, 1, hfst.IDENTITY, hfst.IDENTITY)

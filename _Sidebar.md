@@ -8,8 +8,8 @@
 
   * [[AttReader|AttReader]]
   * [[PrologReader|PrologReader]]
-  * [[HfstBasicTransducer|HfstBasicTransducer]]
-  * [[HfstBasicTransition|HfstBasicTransition]]
+  * [[HfstIterableTransducer|HfstIterableTransducer]]
+  * [[HfstTransition|HfstTransition]]
   * [[HfstTransducer|HfstTransducer]]
   * [[HfstInputStream|HfstInputStream]]
   * [[HfstOutputStream|HfstOutputStream]]

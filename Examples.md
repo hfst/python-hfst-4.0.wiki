@@ -83,8 +83,8 @@ transducer properties and handling exceptions:
  <nowiki>
     
     import hfst
-    # Create as HFST basic transducer [a:b] with transition weight 0.3 and final weight 0.5.
-    t = hfst.HfstBasicTransducer()
+    # Create as HFST iterable transducer [a:b] with transition weight 0.3 and final weight 0.5.
+    t = hfst.HfstIterableTransducer()
     t.add_state(1)
     t.add_transition(0, 1, 'a', 'b', 0.3)
     t.set_final_weight(1, 0.5)
@@ -93,8 +93,8 @@ transducer properties and handling exceptions:
     T = hfst.HfstTransducer(t)
     T.push_weights_to_end()
 
-    # Convert back to HFST basic transducer.
-    tc = hfst.HfstBasicTransducer(T)
+    # Convert back to HFST iterable transducer.
+    tc = hfst.HfstIterableTransducer(T)
     try:
     # Rounding might affect the precision.
         if (0.79 < tc.get_final_weight(1)) and (tc.get_final_weight(1) < 0.81):

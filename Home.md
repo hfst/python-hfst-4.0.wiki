@@ -7,7 +7,7 @@ UTF-8 is chosen as the character encoding used in HFST software. Currently, HFST
 [foma](http://code.google.com/p/foma/) software libraries.
 Other versions may be added in some future release. SFST and foma implementations are unweighted and OpenFst implementation is weighted.
 
-Part of HFST interface has been implemented for HFST's own two transducer formats, HfstBasicTransducer and optimized lookup format.
+Part of HFST interface has been implemented for HFST's own two transducer formats, HfstIterableTransducer and optimized lookup format.
 The previous is useful for accessing individual states and transitions of a transducer, converting between transducer formats and storing transducers in an implementation-independent format.
 The latter is used for fast lookup of strings in a transducer.
 
@@ -28,8 +28,8 @@ with the added support for [[weights|Weights]].
 Features
 
   * Create transducers and apply [[operations|HfstTransducer]] on them
-  * Create transducers [[from scratch|HfstBasicTransducer]]
-  * [[Iterate|HfstBasicTransducer]] through a transducer's states and transitions
+  * Create transducers [[from scratch|HfstIterableTransducer]]
+  * [[Iterate|HfstIterableTransducer]] through a transducer's states and transitions
   * Create transducers by [[tokenizing|HfstTokenizer]] UTF-8 strings with multicharacter symbols
   * Apply two-level, restriction and coercion [[rules|PackageHfstXeroxRules]]
 
