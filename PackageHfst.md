@@ -413,6 +413,34 @@ Compile lexc file `filename` into a transducer.
   * `output` Where output is printed. Possible values are sys.stdout, sys.stderr, a StringIO, sys.stderr being the default?
 Return: On success the resulting transducer, else None.
 
+Examples:
+
+The following example recognizes the words "cat", "dog", "cats" and "dogs" with respective weights 2, 3, 5 and 6:
+
+<nowiki>
+    
+    Multichar_Symbols +Sg +Pl
+    LEXICON Root
+    cat     Num   "weight: 1"       ;
+    dog     Num   "weight: 2"       ;
+    
+    LEXICON Num
+    +Sg:    #     "weight: 1"       ;
+    +Pl:s   #     "weight: 4"       ;
+    
+</nowiki>
+
+The following example recognizes any number of consecutive cats with a weight equal to the number of cats, i.e. "cat" with weight 1, "catcat" with weight 2, etc:
+
+<nowiki>
+    
+    LEXICON Root
+    <[cat::1]+>        #        ;
+
+</nowiki>
+
+Using weights has an effect only if `FORMAT` is weighted, i.e. one of `{ openfst-tropical, openfst-log, optimized-lookup-weighted }`. For more information on using weights in regular expressions, see here.
+
 ---
 
 ### compile_xfst_file (filename, **kwargs)
