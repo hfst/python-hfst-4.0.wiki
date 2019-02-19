@@ -40,7 +40,7 @@ Tutorial
 
 Download
 
-  * [Download and install](https://pypi.python.org/pypi/hfst) HFST Python API (version 3.15.0)
+  * Download and install HFST Python API: [hfst](https://pypi.python.org/pypi/hfst) or [hfst-dev](https://pypi.python.org/pypi/hfst-dev)
 
 Links
 
