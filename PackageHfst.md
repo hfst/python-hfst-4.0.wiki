@@ -99,7 +99,7 @@ An example:
 </nowiki>
 
 Note: In regular expressions, "0" is used for the epsilon.
-See also: <a href="Symbols.html">Symbols</a>
+See also: [[Symbols|Symbols]]
 
 ---
 
@@ -122,7 +122,7 @@ An example:
 </nowiki>
 
 Note: In regular expressions, "?" on either or both sides of a transition is used for the unknown symbol.
-See also: <a href="Symbols.html">Symbols</a>
+See also: [[Symbols|Symbols]]
 
 ---
 
@@ -144,7 +144,7 @@ An example:
 </nowiki>
 
 Note: In regular expressions, a single "?" is used for the identity symbol.
-See also: <a href="Symbols.html">Symbols</a>
+See also: [[Symbols|Symbols]]
 
 ---
 
