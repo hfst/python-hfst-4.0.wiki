@@ -99,7 +99,7 @@ An example:
 </nowiki>
 
 Note: In regular expressions, "0" is used for the epsilon.
-See also: <a href="Symbols.html">Symbols</a>
+See also: [[Symbols|Symbols]]
 
 ---
 
@@ -122,7 +122,7 @@ An example:
 </nowiki>
 
 Note: In regular expressions, "?" on either or both sides of a transition is used for the unknown symbol.
-See also: <a href="Symbols.html">Symbols</a>
+See also: [[Symbols|Symbols]]
 
 ---
 
@@ -144,7 +144,7 @@ An example:
 </nowiki>
 
 Note: In regular expressions, a single "?" is used for the identity symbol.
-See also: <a href="Symbols.html">Symbols</a>
+See also: [[Symbols|Symbols]]
 
 ---
 
@@ -442,7 +442,6 @@ The following example recognizes any number of consecutive cats with a weight eq
 Using weights has an effect only if `FORMAT` is weighted, i.e. one of `{ openfst-tropical, openfst-log, optimized-lookup-weighted }`.
 For more information on using weights in regular expressions, see [[UsingWeights|UsingWeights]].
 
-
 ---
 
 ### compile_xfst_file (filename, **kwargs)
@@ -519,13 +518,13 @@ See also: [[hfst.compile_pmatch_file|PackageHfst#compile_pmatch_file-filename]]
 
 ### start_xfst (**kwargs)
 
-Start interactive xfst compiler.
+Start interactive xfst compiler. The compiler runs with a read-eval-print loop (REPL). That means that each command given is executed and the output is printed, and a new prompt is displayed. Compiler can be exited with the command `exit`.
 
   * `kwargs` Arguments recognized are: type, quit_on_fail.
   * `quit_on_fail` Whether the compiler exits on any error, defaults to False.
   * `type` Implementation type of the compiler, defaults to hfst.get_default_fst_type().
 
-See also: command line tool [hfst-xfst](https://github.com/hfst/hfst/wiki/HfstXfst)
+For information about xfst commands, see wiki page of command line tool [hfst-xfst](https://github.com/hfst/hfst/wiki/HfstXfst).
 
 ---
 
