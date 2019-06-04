@@ -517,13 +517,13 @@ See also: [[hfst.compile_pmatch_file|PackageHfst#compile_pmatch_file-filename]]
 
 ### start_xfst (**kwargs)
 
-Start interactive xfst compiler.
+Start interactive xfst compiler. The compiler runs with a read-eval-print loop (REPL). That means that each command given is executed and the output is printed, and a new prompt is displayed. Compiler can be exited with the command 'exit'.
 
   * `kwargs` Arguments recognized are: type, quit_on_fail.
   * `quit_on_fail` Whether the compiler exits on any error, defaults to False.
   * `type` Implementation type of the compiler, defaults to hfst.get_default_fst_type().
 
-See also: command line tool [hfst-xfst](https://github.com/hfst/hfst/wiki/HfstXfst)
+For information ans examples about various xfst commands, see command line tool [hfst-xfst](https://github.com/hfst/hfst/wiki/HfstXfst).
 
 ---
 
