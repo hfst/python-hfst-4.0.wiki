@@ -413,7 +413,7 @@ Compile lexc file `filename` into a transducer.
   * `output` Where output is printed. Possible values are sys.stdout, sys.stderr, a StringIO, sys.stderr being the default?
 Return: On success the resulting transducer, else None.
 
-Examples:
+Examples of input (given in file `filename`):
 
 The following example recognizes the words "cat", "dog", "cats" and "dogs" with respective weights 2, 3, 5 and 6:
 
@@ -439,7 +439,9 @@ The following example recognizes any number of consecutive cats with a weight eq
 
 </nowiki>
 
-Using weights has an effect only if `FORMAT` is weighted, i.e. one of `{ openfst-tropical, openfst-log, optimized-lookup-weighted }`. For more information on using weights in regular expressions, see here.
+Using weights has an effect only if `FORMAT` is weighted, i.e. one of `{ openfst-tropical, openfst-log, optimized-lookup-weighted }`.
+For more information on using weights in regular expressions, see [[UsingWeights|UsingWeights]].
+
 
 ---
 
