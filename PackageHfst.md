@@ -440,7 +440,7 @@ The following example recognizes any number of consecutive cats with a weight eq
 </nowiki>
 
 Using weights has an effect only if `FORMAT` is weighted, i.e. one of `{ openfst-tropical, openfst-log, optimized-lookup-weighted }`.
-For more information on using weights in regular expressions, see [[UsingWeights|UsingWeights]].
+For more information on using weights in regular expressions, see [[Weights|Weights]].
 
 ---
 
