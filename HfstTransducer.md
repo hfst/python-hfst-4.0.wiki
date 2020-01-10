@@ -8,7 +8,7 @@
     * [[copy (self)|HfstTransducer#copy-self]]
     * [[set_name (self, name)|HfstTransducer#set_name-self-name]]
     * [[get_name (self)|HfstTransducer#get_name-self]]
-    * [[str (self)|HfstTransducer#str-self]]
+    * [[\_\_str\_\_ (self)|HfstTransducer#\_\_str\_\_-self]]
     * [[prune (self)|HfstTransducer#prune-self]]
     * [[set_property (self, property, value)|HfstTransducer#set_property-self-property-value]]
     * [[get_property (self, property)|HfstTransducer#get_property-self-property]]
@@ -29,6 +29,7 @@
     * [[write (self, ostr)|HfstTransducer#write-self-ostr]]
     * [[write_att (self, f, write_weights=True)|HfstTransducer#write_att-self-f-write_weightstrue]]
     * [[write_prolog (self, f, name, write_weights=True)|HfstTransducer#write_prolog-self-f-name-write_weightstrue]]
+    * [[view (self)|HfstTransducer#view-self]]
     * [[minimize (self)|HfstTransducer#minimize-self]]
     * [[n_best (self, n)|HfstTransducer#n_best-self-n]]
     * [[repeat_star (self)|HfstTransducer#repeat_star-self]]
@@ -437,6 +438,33 @@ Write the transducer in prolog format with name `name` to file `f,` `write_weigh
   * `f` A python file where the transducer is written.
   * `name` The name of the transducer that must be given in a prolog file.
   * `write_weights` Whether weights are written.
+
+
+---
+
+### view (self)
+
+Return a dot Digraph representation of the transducer as a graphviz.Source object.
+
+ Inside a Jupyter notebook, the return value will be automatically
+ rendered to an svg image and displayed on the console.
+
+ Examples:
+
+ <nowiki>
+    
+    tr = hfst_dev.regex('foo:bar')
+    tr.view()
+    
+    If inside an intended block, 'display' must be called:
+    
+    if (Foo):
+        tr = hfst_dev.regex('foo:bar')
+        display(tr.view())
+    
+</nowiki>
+
+Note: The function requires graphviz package.
 
 
 ---
